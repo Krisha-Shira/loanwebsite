@@ -1,0 +1,42 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "LoanWebsite", ".", "{A45251D4-4716-4B04-AE6B-26C5E38E9A1B}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.7.2"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_52810"
+		Debug.AspNetCompiler.PhysicalPath = "..\LoanWebsite\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_52810\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_52810"
+		Release.AspNetCompiler.PhysicalPath = "..\LoanWebsite\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_52810\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "52810"
+		SlnRelativePath = "..\LoanWebsite\"
+		DefaultWebSiteLanguage = "Visual C#"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A45251D4-4716-4B04-AE6B-26C5E38E9A1B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A45251D4-4716-4B04-AE6B-26C5E38E9A1B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BD73A898-60C9-4D08-9308-E3FC1F5F21B8}
+	EndGlobalSection
+EndGlobal

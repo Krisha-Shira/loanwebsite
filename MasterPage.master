@@ -1,0 +1,79 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage.master.cs" Inherits="MasterPage" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: auto;
+        }
+        td {
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+        h1 {
+            text-align: center;
+        }
+    </style>
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+
+            <table>
+                <tr>
+                    <td colspan="2">
+                        <center><h1> HDFC loans - Next Step to Dream</h1></center>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td align="left">
+                        Logged In : <asp:Label ID="Label1" runat="server" Text="User Email"></asp:Label>
+                    </td>
+                    <td align="right">
+                        <asp:Button ID="btn_logout" runat="server" Text="Logout" CausesValidation="false" UseSubmitBehavior="false" OnClick="btn_logout_Click" />
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="5" align="center">
+                        <asp:HyperLink ID="home" runat="server" NavigateUrl="HomePage.aspx">Home</asp:HyperLink>
+                        &nbsp;&nbsp;|&nbsp;&nbsp;
+                        <asp:HyperLink ID="new_application" runat="server" NavigateUrl="New Application.aspx">New Application</asp:HyperLink>
+                        &nbsp;&nbsp;|&nbsp;&nbsp;
+                        <asp:HyperLink ID="update_application" runat="server" NavigateUrl="Update Application.aspx">Update Application</asp:HyperLink>
+                        &nbsp;&nbsp;|&nbsp;&nbsp;
+                        <asp:HyperLink ID="discard_application" runat="server" NavigateUrl="Discard Application.aspx">Remove Application</asp:HyperLink>
+                        &nbsp;&nbsp;|&nbsp;&nbsp;
+                        <asp:HyperLink ID="view_all" runat="server" NavigateUrl="View All.aspx">View All</asp:HyperLink>
+                    </td>
+                </tr>
+
+
+                <tr>
+                    <td colspan="5">
+                        <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
+                        </asp:ContentPlaceHolder>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="5">
+                        <h2>Contact Us</h2>
+                        <h3>HDFC loan systems</h3>
+                        <h3>Mumbai, Maharastra, India</h3>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+    </form>
+</body>
+</html>
